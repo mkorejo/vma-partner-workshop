@@ -13,7 +13,7 @@ The workshop combines presentations, practical demonstrations, and collaborative
 + Day 3 – Planning & Customer Engagement
 
 ### Link to the Labs
-+ https://catalog.demo.redhat.com/workshop/w98w2j
++ https://catalog.demo.redhat.com/workshop/crah9q
 
 ## Agenda Day 1
 ### 09:00 - 10:35
